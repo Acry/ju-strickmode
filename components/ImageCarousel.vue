@@ -1,0 +1,128 @@
+<template>
+  <div class="carousel">
+    <button
+        v-if="images.length > visibleCount"
+        class="carousel-arrow left"
+        @click="prevImage"
+        aria-label="Zurück"
+    >&#8592;</button>
+    <div class="carousel-images">
+      <img
+          v-for="(img, idx) in visibleImages"
+          :key="idx"
+          :src="img.src"
+          :srcset="img.srcset"
+          :sizes="img.sizes"
+          class="carousel-image"
+          alt=""
+      />
+    </div>
+    <button
+        v-if="images.length > visibleCount"
+        class="carousel-arrow right"
+        @click="nextImage"
+        aria-label="Weiter"
+    >&#8594;</button>
+  </div>
+</template>
+
+<script setup lang="ts">
+import { ref, computed, onMounted, onUnmounted } from 'vue'
+
+
+
+const images = [
+  { src: '/images/bild1.jpg', srcset: '/images/bild1-small.jpg 600w, /images/bild1.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
+  { src: '/images/bild2.jpg', srcset: '/images/bild2-small.jpg 600w, /images/bild2.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
+  { src: '/images/bild3.jpg', srcset: '/images/bild3-small.jpg 600w, /images/bild3.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
+  // weitere Bilder nach Bedarf
+]
+
+const current = ref(0)
+const visibleCount = ref(3)
+
+function updateVisibleCount() {
+  if (window.innerWidth < 640) {
+    visibleCount.value = 1
+  } else if (window.innerWidth < 1024) {
+    visibleCount.value = 2
+  } else {
+    visibleCount.value = 3
+  }
+}
+
+onMounted(() => {
+  updateVisibleCount()
+  window.addEventListener('resize', updateVisibleCount)
+})
+onUnmounted(() => {
+  window.removeEventListener('resize', updateVisibleCount)
+})
+
+const visibleImages = computed(() => {
+  return Array.from({ length: visibleCount.value }, (_, i) =>
+      images[(current.value + i) % images.length]
+  )
+})
+
+function nextImage() {
+  current.value = (current.value + 1) % images.length
+}
+function prevImage() {
+  current.value = (current.value - 1 + images.length) % images.length
+}
+</script>
+
+<style scoped>
+.carousel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 2rem 0;
+}
+.carousel-images {
+  display: flex;
+  gap: 1rem;
+}
+.carousel-image {
+  width: 200px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.carousel-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(226, 198, 187, 0.7);
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 0.3rem 0.7rem;
+  border-radius: 50%;
+  z-index: 2;
+  transition: background 0.2s;
+}
+.carousel-arrow.left {
+  left: 0.5rem;
+}
+.carousel-arrow.right {
+  right: 0.5rem;
+}
+.carousel-arrow:hover {
+  background: #e2c6bb;
+}
+
+.carousel-image {
+  width: 300px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.25s cubic-bezier(.4,1.5,.5,1);
+}
+.carousel-image:hover {
+  transform: scale(1.06);
+  z-index: 1;
+}
+</style>
