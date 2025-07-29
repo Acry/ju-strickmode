@@ -3,7 +3,7 @@ module.exports = {
         './components/**/*.{vue,js,ts}',
         './layouts/**/*.vue',
         './pages/**/*.vue',
-        './app.vue',
+        './App.vue',
         './plugins/**/*.{js,ts}'
     ],
     theme: {

@@ -1,5 +1,5 @@
 <template>
-  <div class="carousel">
+  <div class="carousel-wrapper">
     <button
         v-if="images.length > visibleCount"
         class="carousel-arrow left"
@@ -74,16 +74,31 @@ function prevImage() {
 </script>
 
 <style scoped>
+.carousel-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  max-width: 1000px;
+  margin: 2rem auto;
+  /* optional: min-height passend zur Bildhöhe */
+  min-height: 220px; /* z.B. bei 200px Bildhöhe + Padding */
+}
 .carousel {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   margin: 2rem 0;
+  max-width: 1000px; /* oder passend zu deinen Bildern */
+  margin-left: auto;
+  margin-right: auto;
 }
 .carousel-images {
   display: flex;
   gap: 1rem;
+  overflow: hidden;
+  max-width: 900px; /* passend zur .carousel */
 }
 .carousel-image {
   width: 200px;
@@ -92,9 +107,7 @@ function prevImage() {
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
 }
 .carousel-arrow {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
+  align-self: center;
   background: rgba(226, 198, 187, 0.7);
   border: none;
   font-size: 2rem;
