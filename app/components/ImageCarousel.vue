@@ -85,7 +85,7 @@ function prevImage() {
   position: relative;
   max-width: 1000px;
   margin: 2rem auto;
-  min-height: 240px; /* feste Höhe für konsistente Darstellung */
+  min-height: 400px; /* feste Höhe für konsistente Darstellung */
 }
 .carousel {
   position: relative;
@@ -107,7 +107,7 @@ function prevImage() {
 }
 .carousel-image {
   width: 280px;
-  height: 200px;
+  height: 350px;
   object-fit: cover;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
@@ -135,7 +135,7 @@ function prevImage() {
 
 .carousel-image {
   width: 280px;
-  height: 200px;
+  height: 350px;
   object-fit: cover;
   border-radius: 8px;
   box-shadow: 0 2px 8px rgba(0,0,0,0.1);
