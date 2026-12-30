@@ -140,11 +140,11 @@ function prevImage() {
   border-style: solid;
 }
 .carousel-arrow.left::before {
-  border-width: 16px 24px 16px 0;
+  border-width: 24px 36px 24px 0;
   border-color: transparent #e2c6bb transparent transparent;
 }
 .carousel-arrow.right::before {
-  border-width: 16px 0 16px 24px;
+  border-width: 24px 0 24px 36px;
   border-color: transparent transparent transparent #e2c6bb;
 }
 
