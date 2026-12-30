@@ -53,7 +53,7 @@
   height: 60px;
   margin-bottom: 0.3rem;
   display: block;
-  border-radius: 8px;
+  border-radius: 50%;
   object-fit: cover;
 }
 .markenname {
