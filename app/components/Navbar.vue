@@ -7,7 +7,7 @@
       <a href="#" class="nav-link">Anleitungen</a>
     </nav>
     <div class="logo-marke">
-      <img src="/logo.webp" alt="Logo" class="logo-img" />
+      <img src="/logo.jpg" alt="Logo" class="logo-img" />
       <span class="markenname">JU Strickmode</span>
     </div>
     <nav class="nav-links">
