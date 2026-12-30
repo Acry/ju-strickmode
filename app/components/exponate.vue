@@ -13,6 +13,6 @@ import ImageCarousel from '~/components/ImageCarousel.vue'
   color: #3f5060;
   text-align: center;
   font-size: 2rem;
-  margin-bottom: 1rem;
+  margin-bottom: 0.5rem;
 }
 </style>
