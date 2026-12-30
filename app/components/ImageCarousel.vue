@@ -5,7 +5,7 @@
         class="carousel-arrow left"
         @click="prevImage"
         aria-label="Zurück"
-    >&#8592;</button>
+></button>
     <div class="carousel-images">
       <img
           v-for="(img, idx) in visibleImages"
@@ -22,7 +22,7 @@
         class="carousel-arrow right"
         @click="nextImage"
         aria-label="Weiter"
-    >&#8594;</button>
+></button>
   </div>
 </template>
 
@@ -131,6 +131,23 @@ function prevImage() {
 }
 .carousel-arrow:hover {
   background: #e2c6bb;
+}
+
+/* Dreiecke statt Pfeile */
+.carousel-arrow::before {
+  content: '';
+  display: block;
+  width: 0;
+  height: 0;
+  border-style: solid;
+}
+.carousel-arrow.left::before {
+  border-width: 12px 16px 12px 0;
+  border-color: transparent #3f5060 transparent transparent;
+}
+.carousel-arrow.right::before {
+  border-width: 12px 0 12px 16px;
+  border-color: transparent transparent transparent #3f5060;
 }
 
 .carousel-image {
