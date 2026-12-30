@@ -55,6 +55,7 @@
   display: block;
   border-radius: 50%;
   object-fit: cover;
+  transform: scale(1.15); /* leichter Zoom, damit der innere Kreis besser sichtbar ist */
 }
 .markenname {
   font-family: 'Boston Regular', sans-serif;
