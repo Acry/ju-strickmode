@@ -121,6 +121,12 @@ function prevImage() {
   height: 350px; /* gleiche Höhe wie Carousel-Bilder */
   flex-shrink: 0;
 }
+.carousel-arrow.left {
+  margin-right: -1rem; /* Pfeil rahmt Bilder von innen ein */
+}
+.carousel-arrow.right {
+  margin-left: -1rem; /* Pfeil rahmt Bilder von innen ein */
+}
 .carousel-arrow:hover {
   transform: scale(1.1);
 }
