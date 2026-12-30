@@ -49,8 +49,8 @@
   align-items: center;
 }
 .logo-img {
-  width: 60px;
-  height: 60px;
+  width: 40px;
+  height: 40px;
   margin-bottom: 0.3rem;
   display: block;
   border-radius: 50%;
