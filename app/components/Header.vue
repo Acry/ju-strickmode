@@ -15,7 +15,7 @@
   background-color: #e2c6bb;
   color: #3f5060;
   font-family: 'Boston Regular', sans-serif;
-  font-size: 0.5rem;
+  font-size: 2.5rem;
 }
 
 @font-face {
