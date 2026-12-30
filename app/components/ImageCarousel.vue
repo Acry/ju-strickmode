@@ -35,7 +35,11 @@ const images = [
   { src: '/images/bild1.jpg', srcset: '/images/bild1-small.jpg 600w, /images/bild1.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
   { src: '/images/bild2.jpg', srcset: '/images/bild2-small.jpg 600w, /images/bild2.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
   { src: '/images/bild3.jpg', srcset: '/images/bild3-small.jpg 600w, /images/bild3.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
-  // weitere Bilder nach Bedarf
+  { src: '/images/bild4.jpg', srcset: '/images/bild4-small.jpg 600w, /images/bild4.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
+  { src: '/images/bild5.jpg', srcset: '/images/bild5-small.jpg 600w, /images/bild5.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
+  { src: '/images/bild6.jpg', srcset: '/images/bild6-small.jpg 600w, /images/bild6.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
+  { src: '/images/bild7.jpg', srcset: '/images/bild7-small.jpg 600w, /images/bild7.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
+  { src: '/images/bild8.jpg', srcset: '/images/bild8-small.jpg 600w, /images/bild8.jpg 1200w', sizes: '(max-width: 600px) 100vw, 600px' },
 ]
 
 const current = ref(0)
