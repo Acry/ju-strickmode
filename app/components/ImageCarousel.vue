@@ -114,7 +114,7 @@ function prevImage() {
   background: #f8f4f2; /* gleiche Farbe wie Willkommen-Hintergrund */
   border: none;
   cursor: pointer;
-  padding: 0.5rem 1.5rem; /* mehr horizontaler Padding für breiteren Hintergrund */
+  padding: 0.5rem 1rem; /* etwas mehr horizontaler Padding */
   z-index: 2;
   transition: transform 0.2s;
   border-radius: 8px;
