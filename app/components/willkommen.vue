@@ -16,7 +16,7 @@
 
 <style scoped>
 .willkommen-text {
-  max-width: 600px;
+  max-width: 900px; /* gleiche Breite wie Carousel inkl. Pfeilen */
   margin: 2rem auto 3rem auto;
   text-align: center;
   color: #3f5060;
