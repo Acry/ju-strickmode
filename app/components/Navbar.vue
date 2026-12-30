@@ -35,6 +35,7 @@
 .nav-link {
   font-family: 'Boston Regular';
   font-size: 14px;
+  font-weight: bold;
   color: #3f5060;
   text-decoration: none;
   transition: color 0.2s;
