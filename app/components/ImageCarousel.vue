@@ -121,6 +121,7 @@ function prevImage() {
   z-index: 2;
   transition: transform 0.2s;
   border-radius: 8px;
+  height: 350px; /* gleiche Höhe wie Carousel-Bilder */
 }
 .carousel-arrow.left {
   left: 0.5rem;
