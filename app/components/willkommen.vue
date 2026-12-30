@@ -17,7 +17,7 @@
 <style scoped>
 .willkommen-text {
   max-width: 600px;
-  margin: 2rem auto 0 auto;
+  margin: 2rem auto 3rem auto;
   text-align: center;
   color: #3f5060;
   font-family: 'Boston Regular', sans-serif;
