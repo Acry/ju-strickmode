@@ -7,7 +7,9 @@
       <a href="#" class="nav-link">Anleitungen</a>
     </nav>
     <div class="logo-marke">
-      <img src="/logo.jpg" alt="Logo" class="logo-img" />
+      <div class="logo-circle">
+        <img src="/logo.jpg" alt="Logo" class="logo-img" />
+      </div>
       <span class="markenname">JU Strickmode</span>
     </div>
     <nav class="nav-links">
@@ -48,14 +50,18 @@
   flex-direction: column;
   align-items: center;
 }
-.logo-img {
+.logo-circle {
   width: 60px;
   height: 60px;
-  margin-bottom: 0.3rem;
-  display: block;
   border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 0.3rem;
+}
+.logo-img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  transform: scale(1.3); /* zoom für besseren inneren Kreis */
+  transform: scale(1.3); /* zoomt nur das Bild im Kreis */
 }
 .markenname {
   font-family: 'Boston Regular', sans-serif;
