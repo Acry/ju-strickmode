@@ -1,7 +1,7 @@
 #!/bin/bash
 # Build-Skript: Generiert Build-Info und injiziert sie
 
-BUILD_DATE=$(date -u '+%Y-%m-%d %H:%M UTC')
+BUILD_DATE=$(date -u '+%d.%m.%Y %H:%M')
 COMMIT_HASH=$(git rev-parse --short HEAD 2>/dev/null || echo "unknown")
 
 echo "Build: $BUILD_DATE ($COMMIT_HASH)"
