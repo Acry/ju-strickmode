@@ -1,5 +1,5 @@
 <script setup>
-const buildInfo = ref<{ date: string; hash: string } | null>(null)
+const buildInfo = ref(null)
 
 onMounted(async () => {
   try {
