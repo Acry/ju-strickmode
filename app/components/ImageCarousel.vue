@@ -85,7 +85,7 @@ function prevImage() {
   position: relative;
   max-width: 1000px;
   margin: 0 auto;
-  min-height: 400px; /* feste Höhe für konsistente Darstellung */
+  min-height: 360px; /* Bildhöhe + etwas Puffer */
 }
 .carousel {
   position: relative;
