@@ -61,7 +61,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.3); /* zoomt nur das Bild im Kreis */
+  transform: scale(1.2); /* zoomt nur das Bild im Kreis */
 }
 .markenname {
   font-family: 'Boston Regular', sans-serif;
