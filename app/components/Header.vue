@@ -1,6 +1,6 @@
 <template>
   <header class="flex items-center justify-center space-x-4 p-4 custom-header-bg">
-    <h1>JU Strickmode die anspricht</h1>
+    <h1>JU, Strickmode die anspricht</h1>
   </header>
 </template>
 
