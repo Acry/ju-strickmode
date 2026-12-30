@@ -114,18 +114,12 @@ function prevImage() {
   background: #f8f4f2; /* gleiche Farbe wie Willkommen-Hintergrund */
   border: none;
   cursor: pointer;
-  padding: 0.5rem;
+  padding: 0.5rem 1.5rem; /* mehr horizontaler Padding für breiteren Hintergrund */
   z-index: 2;
   transition: transform 0.2s;
   border-radius: 8px;
   height: 350px; /* gleiche Höhe wie Carousel-Bilder */
   flex-shrink: 0;
-}
-.carousel-arrow.left {
-  margin-right: -1rem; /* Pfeil rahmt Bilder von innen ein */
-}
-.carousel-arrow.right {
-  margin-left: -1rem; /* Pfeil rahmt Bilder von innen ein */
 }
 .carousel-arrow:hover {
   transform: scale(1.1);
