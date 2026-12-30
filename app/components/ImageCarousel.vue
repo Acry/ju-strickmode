@@ -114,12 +114,13 @@ function prevImage() {
 }
 .carousel-arrow {
   align-self: center;
-  background: transparent;
+  background: #f8f4f2; /* gleiche Farbe wie Willkommen-Hintergrund */
   border: none;
   cursor: pointer;
   padding: 0.5rem;
   z-index: 2;
   transition: transform 0.2s;
+  border-radius: 8px;
 }
 .carousel-arrow.left {
   left: 0.5rem;
