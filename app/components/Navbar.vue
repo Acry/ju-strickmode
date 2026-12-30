@@ -49,11 +49,11 @@
   align-items: center;
 }
 .logo-img {
-  width: 40px;
-  height: 40px;
+  width: 60px;
+  height: 60px;
   margin-bottom: 0.3rem;
   display: block;
-  border-radius: 50%;
+  border-radius: 8px;
   object-fit: cover;
 }
 .markenname {
