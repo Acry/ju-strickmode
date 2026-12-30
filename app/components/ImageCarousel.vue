@@ -83,27 +83,24 @@ function prevImage() {
   align-items: center;
   justify-content: center;
   position: relative;
-  max-width: 1000px;
+  max-width: 1000px; /* gleiche Breite wie Willkommen-Text */
   margin: 0 auto;
-  min-height: 360px; /* Bildhöhe + etwas Puffer */
+  min-height: 360px;
 }
 .carousel {
-  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   margin: 2rem 0;
-  max-width: 1000px; /* oder passend zu deinen Bildern */
-  margin-left: auto;
-  margin-right: auto;
+  width: 100%;
 }
 .carousel-images {
   display: flex;
   gap: 1rem;
   overflow: hidden;
-  max-width: 900px; /* passend zur .carousel */
   align-items: center;
   justify-content: center;
+  flex: 1;
 }
 .carousel-image {
   width: 280px;
@@ -122,12 +119,7 @@ function prevImage() {
   transition: transform 0.2s;
   border-radius: 8px;
   height: 350px; /* gleiche Höhe wie Carousel-Bilder */
-}
-.carousel-arrow.left {
-  left: 0.5rem;
-}
-.carousel-arrow.right {
-  right: 0.5rem;
+  flex-shrink: 0;
 }
 .carousel-arrow:hover {
   transform: scale(1.1);
