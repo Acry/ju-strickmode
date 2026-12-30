@@ -114,14 +114,12 @@ function prevImage() {
 }
 .carousel-arrow {
   align-self: center;
-  background: rgba(226, 198, 187, 0.7);
+  background: transparent;
   border: none;
-  font-size: 2rem;
   cursor: pointer;
-  padding: 0.3rem 0.7rem;
-  border-radius: 50%;
+  padding: 0.5rem;
   z-index: 2;
-  transition: background 0.2s;
+  transition: transform 0.2s;
 }
 .carousel-arrow.left {
   left: 0.5rem;
@@ -130,10 +128,10 @@ function prevImage() {
   right: 0.5rem;
 }
 .carousel-arrow:hover {
-  background: #e2c6bb;
+  transform: scale(1.1);
 }
 
-/* Dreiecke statt Pfeile */
+/* Dreiecke in Rosa */
 .carousel-arrow::before {
   content: '';
   display: block;
@@ -142,12 +140,12 @@ function prevImage() {
   border-style: solid;
 }
 .carousel-arrow.left::before {
-  border-width: 12px 16px 12px 0;
-  border-color: transparent #3f5060 transparent transparent;
+  border-width: 16px 24px 16px 0;
+  border-color: transparent #e2c6bb transparent transparent;
 }
 .carousel-arrow.right::before {
-  border-width: 12px 0 12px 16px;
-  border-color: transparent transparent transparent #3f5060;
+  border-width: 16px 0 16px 24px;
+  border-color: transparent transparent transparent #e2c6bb;
 }
 
 .carousel-image {
